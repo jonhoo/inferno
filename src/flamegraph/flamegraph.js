@@ -212,6 +212,11 @@ function update_text_for_elements(elements) {
         }
 
         var substringLength = Math.floor(w / known_font_width) - 2;
+        // A truncated label needs room for at least one character besides "..".
+        if (substringLength <= 0) {
+            textElemNewAttributes.push([newX, ""]);
+            continue;
+        }
         if (truncate_text_right) {
             // Truncate the right side of the text.
             textElemNewAttributes.push([newX, txt.substring(0, substringLength) + ".."]);
