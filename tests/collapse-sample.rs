@@ -50,6 +50,13 @@ fn collapse_sample_no_modules() {
 }
 
 #[test]
+fn collapse_sample_should_sum_identical_stacks() {
+    let test_file = "./tests/data/collapse-sample/identical-stacks.txt";
+    let result_file = "./tests/data/collapse-sample/results/identical-stacks.txt";
+    test_collapse_sample(test_file, result_file, Options::default()).unwrap()
+}
+
+#[test]
 fn collapse_sample_should_log_warning_for_ending_before_call_graph_start() {
     test_collapse_sample_logs(
         "./tests/data/collapse-sample/end-before-call-graph-start.txt",

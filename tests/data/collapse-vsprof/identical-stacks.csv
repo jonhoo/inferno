@@ -1,0 +1,5 @@
+Level,Function Name,Number of Calls,Elapsed Inclusive Time %,Elapsed Exclusive Time %,Avg Elapsed Inclusive Time,Avg Elapsed Exclusive Time,Module Name,
+0,"app.exe",0,100.00,0.00,0.00,0.00,"",
+1,"main",5,100.00,0.00,0.00,0.00,"app.exe",
+2,"read",2,40.00,40.00,0.00,0.00,"a.dll",
+2,"read",3,60.00,60.00,0.00,0.00,"b.dll",

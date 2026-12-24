@@ -32,6 +32,13 @@ fn collapse_vsprof_default() {
 }
 
 #[test]
+fn collapse_vsprof_should_sum_identical_stacks() {
+    let test_file = "./tests/data/collapse-vsprof/identical-stacks.csv";
+    let result_file = "./tests/data/collapse-vsprof/results/identical-stacks.txt";
+    test_collapse_vsprof(test_file, result_file).unwrap()
+}
+
+#[test]
 fn collapse_vsprof_should_log_warning_for_ending_before_call_graph_start() {
     test_collapse_vsprof_logs(
         "./tests/data/collapse-vsprof/empty-file.csv",

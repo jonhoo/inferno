@@ -50,6 +50,17 @@ fn collapse_vtune_no_modules() {
 }
 
 #[test]
+fn collapse_vtune_should_sum_identical_stacks() {
+    let test_file = "./tests/data/collapse-vtune/identical-stacks.csv";
+    let result_file = "./tests/data/collapse-vtune/results/identical-stacks-no-modules.txt";
+
+    let mut options = Options::default();
+    options.no_modules = true;
+
+    test_collapse_vtune(test_file, result_file, options).unwrap()
+}
+
+#[test]
 fn collapse_vtune_should_log_warning_for_ending_before_header() {
     test_collapse_vtune_logs(
         "./tests/data/collapse-vtune/end-before-header.csv",
