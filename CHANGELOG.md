@@ -20,6 +20,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Sum the samples of identical stacks when collapsing `sample`, VTune and Visual Studio profiler output, instead of keeping only the last one. [#387](https://github.com/jonhoo/inferno/pull/387)
+
 ### Security
 
 ## [0.12.8] - 2026-07-18

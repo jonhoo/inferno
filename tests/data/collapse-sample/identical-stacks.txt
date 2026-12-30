@@ -1,0 +1,7 @@
+Call graph:
+    10 Thread_1
+    + 10 main  (in app) + 41  [0x100001000]
+    +   7 work  (in app) + 12  [0x100002000]
+    +   3 work  (in app) + 96  [0x100002054]
+
+Total number in stack (recursive counted multiple, when >=5):

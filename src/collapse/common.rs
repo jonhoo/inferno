@@ -392,18 +392,6 @@ impl Occurrences {
         Occurrences::MultiThreaded(Arc::new(map))
     }
 
-    /// Inserts a key-count pair into the map. If the map did not have this key
-    /// present, `None` is returned. If the map did have this key present, the
-    /// value is updated, and the old value is returned.
-    pub(crate) fn insert(&mut self, key: String, count: u64) -> Option<u64> {
-        use self::Occurrences::*;
-        match self {
-            SingleThreaded(map) => map.insert(key, count),
-            #[cfg(feature = "multithreaded")]
-            MultiThreaded(arc) => arc.insert(key, count),
-        }
-    }
-
     /// Inserts a key-count pair into the map if the key does not already exist.
     /// If the key does already exist, adds count to the current value of the
     /// existing key.

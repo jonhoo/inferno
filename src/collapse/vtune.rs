@@ -167,6 +167,6 @@ impl Folder {
     }
 
     fn write_stack(&self, occurrences: &mut Occurrences, time: u64) {
-        occurrences.insert(self.stack.join(";"), time);
+        occurrences.insert_or_add(self.stack.join(";"), time);
     }
 }

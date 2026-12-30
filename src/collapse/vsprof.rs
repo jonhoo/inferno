@@ -170,7 +170,7 @@ impl Folder {
     fn write_stack(&self, occurrences: &mut Occurrences) {
         if let Some(nsamples) = self.stack.last().map(|(_, n)| *n).filter(|n| *n > 0) {
             let functions: Vec<_> = self.stack.iter().map(|(f, _)| &f[..]).collect();
-            occurrences.insert(functions.join(";"), nsamples);
+            occurrences.insert_or_add(functions.join(";"), nsamples);
         }
     }
 }

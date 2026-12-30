@@ -242,6 +242,6 @@ impl Folder {
                 }
             }
         }
-        occurrences.insert(self.stack.join(";"), self.current_samples);
+        occurrences.insert_or_add(self.stack.join(";"), self.current_samples);
     }
 }

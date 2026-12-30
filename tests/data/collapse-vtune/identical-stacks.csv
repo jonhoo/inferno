@@ -1,0 +1,5 @@
+Function Stack,CPU Time:Self,Module
+Total,0.0,[Unknown]
+ main,0.0,app.exe
+  read,0.010,a.dll
+  read,0.020,b.dll
